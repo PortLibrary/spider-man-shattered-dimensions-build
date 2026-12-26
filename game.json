@@ -1,0 +1,17 @@
+{
+  "repo": "SpidermanSDiOS",
+  "revision": "61f8e59eda3b4d540141ca8f072971952a356a0e",
+  "title": "Spider-Man: Shattered Dimensions",
+  "disc": "1",
+  "media": "06AAF6AB",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "02fc7df33afb94fb2e3a0cf7ccfbf59cc357beb6351cc3c906a60e56aaf487f4"
+    },
+    {
+      "path": "data/gamelogic.dll",
+      "sha256": "fee24e5257c3c735ba0a8a01dbe9d01fa8a2abb97d48ed5d90f7350ce8179fc6"
+    }
+  ]
+}
